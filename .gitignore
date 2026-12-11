@@ -1,0 +1,6 @@
+# Raw downloads are large (UK HPI full file ~34 MB): see data/raw/README.md for links
+data/raw/*
+!data/raw/README.md
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

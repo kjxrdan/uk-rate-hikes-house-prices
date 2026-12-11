@@ -1,0 +1,18 @@
+{
+  "forest_random_split": 1.28,
+  "forest_year_split": 3.92,
+  "lin_rates_rank": 0.9,
+  "lin_norates_rank": 0.65,
+  "lin_rates_mae": 9.46,
+  "lin_norates_mae": 4.41,
+  "median_mae": 6.23,
+  "lin_rates_avgpred": -7.0,
+  "avg_actual": -2.8,
+  "leaky_mae": 6.36,
+  "perm_as_good": 0.0,
+  "perm_null_median": 0.65,
+  "logit_rates_recall": 0.59,
+  "logit_norates_recall": 0.73,
+  "logit_rates_acc": 0.63,
+  "logit_norates_acc": 0.63
+}
